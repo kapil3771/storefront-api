@@ -213,23 +213,3 @@ java -jar build/libs/storefront-api-0.0.1-SNAPSHOT.jar
 ```
 
 The Spring Boot context test uses an in-memory H2 database. The runnable JAR uses the selected application profile and reads external configuration from the current working directory.
-
-## Publish a copy from the ZIP
-
-Extract the archive and open the `storefront-api` folder in a terminal. Use your own MySQL credentials and JWT signing key when preparing the local configuration. [Run locally](#run-locally)
-
-Create an empty repository in your GitHub account. Replace the example remote URL in the commands below with the URL of your repository and authenticate with your GitHub account when Git prompts you.
-
-```bash
-git init -b main
-git add .
-git commit -m "Import Storefront API"
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
-```
-
-## Source and history
-
-Storefront API adapts the original e-commerce course project. [Original course repository and revision](https://github.com/zuhayrSalman/authorizedEcommerce/tree/30f287f03b5a80c5b06901f745712d742c5d1569)
-
-The published phase commits reconstruct the existing code in dependency order. Each phase has an assigned day in the 15-day timeline. Git's committer dates record when the reconstruction was created.
